@@ -1,0 +1,25 @@
+{
+  "name": "imfps",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MayankAggarwalGithub/IMFPS.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MayankAggarwalGithub/IMFPS/issues"
+  },
+  "homepage": "https://github.com/MayankAggarwalGithub/IMFPS#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mqtt": "^5.15.1",
+    "socket.io": "^4.8.3"
+  }
+}
